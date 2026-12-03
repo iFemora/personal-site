@@ -18,7 +18,6 @@ export type FieldNote = {
   audio?: FieldNoteAudio;
   transcript?: string;
   links?: FieldNoteLink[];
-  graphic?: "look-again"; // a bespoke figure rendered after the body
 };
 
 export const fieldNotes: FieldNote[] = fieldNotesData as FieldNote[];

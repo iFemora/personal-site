@@ -1,5 +1,6 @@
 import type { MDXComponents } from "mdx/types";
 import Link from "next/link";
+import LookAgainGraphic from "@/components/essay/LookAgainGraphic";
 
 const components: MDXComponents = {
   h1: ({ children }) => (
@@ -75,6 +76,7 @@ const components: MDXComponents = {
   ),
   em: ({ children }) => <em className="italic">{children}</em>,
   strong: ({ children }) => <strong className="font-semibold">{children}</strong>,
+  LookAgainGraphic,
 };
 
 export function useMDXComponents(): MDXComponents {

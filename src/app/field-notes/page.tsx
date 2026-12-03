@@ -10,7 +10,6 @@ import {
 } from "@femora/design-system";
 import ExternalArrow from "@/components/ExternalArrow";
 import HireMe from "@/components/HireMe";
-import LookAgainGraphic from "@/components/notes/LookAgainGraphic";
 
 export const metadata: Metadata = {
   title: "Notes",
@@ -67,8 +66,6 @@ export default function FieldNotesPage() {
                       {para}
                     </p>
                   ))}
-
-                {note.graphic === "look-again" && <LookAgainGraphic />}
 
                 {note.audio && (
                   <div className="mt-5 first:mt-0">
